@@ -1,0 +1,31 @@
+maior = 0
+menor = float('inf')
+
+qtd_masc = 0
+qtd_fem = 0
+soma_masc = 0
+
+for i in range(15):
+    altura = float(input("Digite a altura: "))
+    genero = input("Digite o gênero (M/F): ").strip().upper()
+
+    if altura > maior:
+        maior = altura
+    if altura < menor:
+        menor = altura
+
+    if genero == "M":
+        soma_masc += altura
+        qtd_masc += 1
+    elif genero == "F":
+        qtd_fem += 1
+
+if qtd_masc > 0:
+    media_masc = soma_masc / qtd_masc
+else:
+    media_masc = 0
+
+print("Maior altura:", maior)
+print("Menor altura:", menor)
+print("Média altura masculina:", media_masc)
+print("Quantidade feminina:", qtd_fem)
